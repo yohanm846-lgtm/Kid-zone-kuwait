@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kid Zone Kuwait Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Kid Zone Kuwait Booking Form</h1>
+    <form id="bookingForm">
+      <label>Parent Name</label>
+      <input type="text" name="parentName" required>
+
+      <label>Child Name</label>
+      <input type="text" name="childName" required>
+
+      <label>Child Age</label>
+      <input type="number" name="childAge" min="1" max="18" required>
+
+      <label>Date of Booking</label>
+      <input type="date" name="bookingDate" required>
+
+      <label>Time of Booking</label>
+      <input type="time" name="bookingTime" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone</label>
+      <input type="tel" name="phone" required>
+
+      <label>Special Requests</label>
+      <textarea name="message"></textarea>
+
+      <button type="submit">Book Now</button>
+    </form>
+    <p id="responseMessage"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
